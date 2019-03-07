@@ -42,6 +42,26 @@ Here is a list of all of the items, their descriptions, and their effects.
   * Special effects: Damage dealt is increased by 33%. Each time you climb a floor, take 4 damage.
 
 ### **Defensive items** (Items that give you block through the 'Defend' command in battle.
+* Loincloth: "It's for public decency"
+  * Defense: 0
+  * Special effects: None
 * Shield: "You should probably use this."
   * Defense: 10
   * Special effects: None
+* Frayed Cloth Armor: "A frayed, deteriorating cloth"
+  * Defense: 4
+  * Special effects: None
+* Steel Plate Armor: "Strong armor worn by an old warrior"
+  * Defense: 25
+  * Special effects: None
+* Cloak: "The cloak of an assassin"
+  * Defense: 6
+  * Special effects: 5% chance to dodge enemy attacks
+* Armored Shirt: "shirt with armor"
+  * Defense: 10
+  * Special effects: None
+* Glowing Eyes: "A large stone statue with red glowing eyes"
+  * Defense: 12
+  * Special effects: None
+
+### **Offensive items** (Items that deal damage through the 'Attack' command in battle.
