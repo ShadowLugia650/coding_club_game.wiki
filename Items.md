@@ -1,5 +1,3 @@
-
-***
 Here is a list of all of the items, their descriptions, and their effects.
 
 ### **Offensive items** (Items that deal damage through the 'Attack' command in battle.
