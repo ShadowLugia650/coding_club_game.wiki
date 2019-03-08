@@ -21,7 +21,7 @@
   * Possible Attacks:
     * Stab: Deal 15 damage.
     * Slash: Deal 30 damage.
-* Jabberwocky: (The Vorpal Blade from the Stranger event is necessary to defeat this enemy.)
+* Jabberwocky: (The [Vorpal Blade](https://github.com/ShadowLugia650/coding_club_game/wiki/Items#offensive-items-items-that-deal-damage-through-the-attack-command-in-battle) from the Stranger event is necessary to defeat this enemy.)
   * Health: 1000
   * Possible Attacks:
     * Eviscerate: Deal 89 damage.
@@ -34,7 +34,7 @@
   * Health: 20
   * Possible Attacks:
     * Dry Strike: Deal 20 damage.
-    * Venomous Bite: Deal 15 damage. Add the "Toxins" curse to the player's curses with a severity of 3.
+    * Venomous Bite: Deal 15 damage. Add the "[Toxins](https://github.com/ShadowLugia650/coding_club_game/wiki/Curses#curses-which-affect-the-player)" curse to the player's curses with a severity of 3.
       * Snak may not use Venomous bite twice in a row.
 * Sorserer:
   * Health: 25
