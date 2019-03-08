@@ -8,6 +8,7 @@
   * Health: 1
   * Possible Attacks: 
     * Stab: Deal 25 damage.
+
 ### **Medium Enemies:**
 * Ghoul: (May attack in hordes of 4 Ghouls)
   * Health: 40
@@ -47,6 +48,7 @@
     * Thwack: Deal 15 damage.
     * Smack: Deal 5 damage.
     * Crack: Deal 10 damage.
+
 ### **Hard Enemies:**
 * Collector:
   * Health: 100. Gains 30 health for each item in your inventory.
@@ -71,3 +73,28 @@
       1. Deals damage equal to this enemy's base damage.
       2. Deals damage equal to this enemy's base damage - 5.
       3. Deals damage equal to this enemy's base damage + 10.
+* Heart:
+  * Health: 550
+  * Base Damage: 2 (Increased by Reap every 3 turns).
+  * Possible Attacks:
+    * Pummel: Each time this enemy uses pummel, the number of times it hits increases by 5. Deals damage equal to this enemy's base damage multiple times.
+    * Siphon: Deals damage equal to this enemy's base damage + 18. Heals for unblocked damage dealt.
+    * Reap: Increases this enemy's base damage by five times the number of times this move has been used, including the current use.
+    * This enemy has a preset attack pattern. Every three turns, it uses Reap. On the first turn, or if it has just used Reap, it randomly selects one of the other two attacks. On the next turn, it uses the other attack.
+
+### **Impossible Enemies:**
+* Time Eater:
+  * Health: 450
+  * Base Damage: 
+    * If the player has more than 50 items in their inventory, this enemy gains damage equal to the number of items they have divided by 3.
+    * This enemy gains damage based on the amount of time the player has spent during the current run.
+  * Upon reaching half health or below, switches into phase two and begins using different attacks.
+  * Phase 1 Attacks:
+    * Consume: Heals itself based on its current base damage.
+    * Strike: Deals damage equal to this enemy's base damage.
+    * Future Doom: In 3 turns, deals damage equal to this enemy's base damage + 30.
+    * Stall: Waits 10 seconds. Increases its damage tenfold.
+  * Phase 2 Attacks:
+    * Minute Spear: Deals damage equal to this enemy's base damage + 5.
+    * Hour Skewer: Deals damage equal to this enemy's base damage * 2. Has a 25% chance to miss.
+    * Future Doom: In 2 turns, deals damage equal to this enemy's base damage * 5.
