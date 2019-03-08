@@ -8,8 +8,8 @@
 * Hubris:
   * Allows impossible rooms to naturally occur on the map.
 * Stupidity:
-  * Causes combat encounters to randomly select a choice between Attacking, Defending, and using Magic, but increases the power of your Swords of Stupidity threefold.
-  * When removed, the strength of your Swords of Stupidity decrease.
+  * Causes combat encounters to randomly select a choice between Attacking, Defending, and using Magic, but increases the power of your [Swords of Stupidity](https://github.com/ShadowLugia650/coding_club_game/wiki/Items#offensive-items-items-that-deal-damage-through-the-attack-command-in-battle) threefold.
+  * When removed, the strength of your [Swords of Stupidity](https://github.com/ShadowLugia650/coding_club_game/wiki/Items#offensive-items-items-that-deal-damage-through-the-attack-command-in-battle) decrease.
 
 ### **Curses which affect items:**
 * Ephemeral:
