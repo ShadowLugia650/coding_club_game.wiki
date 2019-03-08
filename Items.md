@@ -64,4 +64,24 @@ Here is a list of all of the items, their descriptions, and their effects.
   * Defense: 12
   * Special effects: None
 
-### **Offensive items** (Items that deal damage through the 'Attack' command in battle.
+### **Magic items** (Items that have special effects through the 'Magic' command in battle.
+* Wand of Confusion: "Bamboozles, hoodwinks, leads astray, runs amok, and flat out deceives your enemies"
+  * The enemy's damage is set to a random number between 0 and its standard base damage.
+* Staff of Gold: ""
+  * Starts with 150 charges. Lose 10 charges on use. Gain gold equal to the number of remaining charges + 10.
+* Orb of Thunder: "It's an orb. And it zaps people with lightning. But thunder sounded better for the name, so that's what we went with."
+  * Deals 8 damage.
+* Orb of Vampirism: "A curious, swirling, dark-purple orb. It seems to radiate dark energy."
+  * Deals 6 damage and heal 6 HP.
+* Staff of Luck: "Test your luck"
+  * Generates a random number from 1 to 20. The player has 4 chances to guess the number. If they guess correctly on the first try, instantly kills the enemy. If they guess correctly with the remaining tries, halves the enemy's health.
+* Amplifying Orb: "Amplifies your attacks with the Demonic Blade"
+  * Doubles your Demonic Blade's damage for this combat.
+* Epi-Tome: "The Epitome of Magical Abilities in a Tome."
+  * Starting at 75, deals 15 extra damage for each magic item in your inventory (Includes itself). Heals for damage dealt.
+
+### **Potions** (Items which can be used outside of combat with the drink option.)
+* Health Potion: "It heals you.. supposedly" 
+  * Heal 10 health.
+* Antidote: "You're told it can cure poisoning..."
+  * Clears one instance of the "Toxins" curse from your curses.
