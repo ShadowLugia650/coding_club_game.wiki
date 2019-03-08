@@ -9,7 +9,7 @@ Here is a list of all of the items, their descriptions, and their effects.
   * Special effects: Damage increases by taking more damage during the event in which it is obtained.
 * Vorpal Blade: "A razor-sharp sword. Outlines of strange and terrifying beasts are engraved on the blade."
   * Damage: 15
-  * Special effects: Damage increases to 1000 when fighting against the Jabberwocky
+  * Special effects: Damage increases to 1000 when fighting against the [Jabberwocky](https://github.com/ShadowLugia650/coding_club_game/wiki/Enemies#medium-enemies)
 * Rusty Sword: "A rusted, brittle sword from a traveler long forgotten..."
   * Damage: 4
   * Special effects: None
@@ -84,4 +84,4 @@ Here is a list of all of the items, their descriptions, and their effects.
 * Health Potion: "It heals you.. supposedly" 
   * Heal 10 health.
 * Antidote: "You're told it can cure poisoning..."
-  * Clears one instance of the "Toxins" curse from your curses.
+  * Clears one instance of the "[Toxins](https://github.com/ShadowLugia650/coding_club_game/wiki/Curses#curses-which-affect-the-player)" curse from your curses.
