@@ -5,6 +5,7 @@
 * Toxins:
   * Deals damage during combat and when climbing floors. Damage is amplified if the player has Exhaustion.
     * During combat, damage dealt by Toxins is reduced by 25%.
+    * Each floor you climb, the Toxins' severity decrease by 1. Removes itself when it reaches 0.
 * Hubris:
   * Allows impossible rooms to naturally occur on the map.
 * Stupidity:
