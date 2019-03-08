@@ -1,1 +1,73 @@
-> Easy Enemies:
+### **Easy Enemies:**
+* Zombo-Man:
+  * Health: 10
+  * Possible Attacks: 
+    * Punch: Deal 1 damage. 
+    * Block: Gain 1 block.
+* Treasure Goblin:
+  * Health: 1
+  * Possible Attacks: 
+    * Stab: Deal 25 damage.
+### **Medium Enemies:**
+* Ghoul: (May attack in hordes of 4 Ghouls)
+  * Health: 40
+  * Possible Attacks:
+    * Swipe: Deal 7 damage.
+    * Rob: Deal 5 damage. Steal 3-6 gold. Gold is not returned at the end of combat.
+    * Siphon: Deal 4 damage. Heal for unblocked damage dealt.
+* Bog Giant:
+  * Health: 200
+  * Possible Attacks:
+    * Stab: Deal 15 damage.
+    * Slash: Deal 30 damage.
+* Jabberwocky: (The Vorpal Blade from the Stranger event is necessary to defeat this enemy.)
+  * Health: 1000
+  * Possible Attacks:
+    * Eviscerate: Deal 89 damage.
+* Grenlim: 
+  * Health: 35
+  * Possible Attacks:
+    * Slash: Deal 15 damage.
+    * Strike: Deal 13 damage.
+* Snak:
+  * Health: 20
+  * Possible Attacks:
+    * Dry Strike: Deal 20 damage.
+    * Venomous Bite: Deal 15 damage. Add the "Toxins" curse to the player's curses with a severity of 3.
+      * Snak may not use Venomous bite twice in a row.
+* Sorserer:
+  * Health: 25
+  * Possible Attacks:
+    * Thunder Strike: Deal 18 damage.
+    * Siphon: Deal 12 damage. Heal for unblocked damage dealt.
+* Gargoyle:
+  * Health: 200
+  * Possible Attacks:
+    * Whack: Deal 10 damage.
+    * Thwack: Deal 15 damage.
+    * Smack: Deal 5 damage.
+    * Crack: Deal 10 damage.
+### **Hard Enemies:**
+* Collector:
+  * Health: 100. Gains 30 health for each item in your inventory.
+  * Base Damage: Deals a base damage equal to twice the number of items in your inventory + 1
+  * Possible Attacks:
+    * Stab: Deals damage equal to this enemy's base damage.
+    * Siphon: Deals damage equal to this enemy's base damage - 3. Heals for unblocked damage dealt.
+    * Slash: Deals damage equal to this enemy's base damage + 1.
+* Demonic Warrior:
+  * Health: 300
+  * Base Damage: Starting at 10, this enemy's damage increases by 3 each turn.
+  * Upon reaching half health or below, switches into phase two and begins using different attacks.
+  * Phase 1 Attacks:
+    * Slash: Deals damage equal to this enemy's base damage.
+    * Strike: Deals damage equal to this enemy's base damage + 5.
+    * Double Strike: Deals damage equal to this enemy's base damage - 10. Hits twice.
+    * Amplify: Doubles this enemy's base damage.
+  * Phase 2 Attacks:
+    * Strike: Deals damage equal to this enemy's base damage + 5.
+    * Double Strike: Deals damage equal to this enemy's base damage - 6. Hits twice.
+    * Combo Slash: Hits three times.
+      1. Deals damage equal to this enemy's base damage.
+      2. Deals damage equal to this enemy's base damage - 5.
+      3. Deals damage equal to this enemy's base damage + 10.
