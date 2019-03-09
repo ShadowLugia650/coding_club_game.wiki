@@ -85,3 +85,5 @@ Here is a list of all of the items, their descriptions, and their effects.
   * Heal 10 health.
 * Antidote: "You're told it can cure poisoning..."
   * Clears one instance of the "[Toxins](https://github.com/ShadowLugia650/coding_club_game/wiki/Curses#curses-which-affect-the-player)" curse from your curses.
+* Ohgur Guts: "Ew! Slimy ohgur guts. Maybe they can heal you..."
+  * Heal 15 health.
