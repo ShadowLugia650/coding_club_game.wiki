@@ -56,7 +56,7 @@
     * Colossal Punch: Deal 50 damage.
       * When using Colossal Punch, this enemy has to charge up for one turn first.
 * Ohgur:
-  * Health: 45
+  * Health: 70
   * Possible Attacks:
     * Kick: Deal 24 damage.
     * Slash: Deal 27 damage.
