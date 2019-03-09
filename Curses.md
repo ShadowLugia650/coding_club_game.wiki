@@ -12,6 +12,7 @@
   * Causes combat encounters to randomly select a choice between Attacking, Defending, and using Magic, but increases the power of your [Swords of Stupidity](https://github.com/ShadowLugia650/coding_club_game/wiki/Items#offensive-items-items-that-deal-damage-through-the-attack-command-in-battle) threefold.
   * When removed, the strength of your [Swords of Stupidity](https://github.com/ShadowLugia650/coding_club_game/wiki/Items#offensive-items-items-that-deal-damage-through-the-attack-command-in-battle) decrease.
 * Madness
+  * Yes yes yes yes yes yes yes.
   * Each time you climb a floor, randomly take 3-6 damage, lose a random item, or gain a random item(not implemented yet)
 
 ### **Curses which affect items:**
