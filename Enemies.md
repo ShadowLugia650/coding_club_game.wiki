@@ -8,12 +8,6 @@
   * Health: 1
   * Possible Attacks: 
     * Stab: Deal 25 damage.
-* Ohgur:
-  * Health: 45
-  * Possible Attacks:
-    * Kick: Deal 24 damage.
-    * Slash: Deal 27 damage.
-This guy here needs some nerfing or needs to be moved to medium.
 
 ### **Medium Enemies:**
 * Ghoul: (May attack in hordes of 4 Ghouls)
@@ -61,6 +55,11 @@ This guy here needs some nerfing or needs to be moved to medium.
     * Smack: Deal 20 damage.
     * Colossal Punch: Deal 50 damage.
       * When using Colossal Punch, this enemy has to charge up for one turn first.
+* Ohgur:
+  * Health: 45
+  * Possible Attacks:
+    * Kick: Deal 24 damage.
+    * Slash: Deal 27 damage.
 
 ### **Hard Enemies:**
 * Collector:
