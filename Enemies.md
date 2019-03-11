@@ -58,8 +58,8 @@
 * Ohgur:
   * Health: 70
   * Possible Attacks:
-    * Kick: Deal 24 damage.
-    * Slash: Deal 27 damage.
+    * Kick: Deal 10 damage.
+    * Slash: Deal 15 damage.
 
 ### **Hard Enemies:**
 * Collector:
